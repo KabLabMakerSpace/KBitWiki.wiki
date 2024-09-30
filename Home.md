@@ -3,6 +3,6 @@ Welcome to the KBitWiki wiki!
 
 The project Architecture
 
-![image](https://github.com/user-attachments/assets/26ee13aa-db4e-46c8-9451-771b82781c0c)
+![stack](https://github.com/user-attachments/assets/87609bd0-2824-4c5a-a1e0-9277b6464f06)
 
 See the sidebar for specific build instructions and more detailed information about this project.
