@@ -1,2 +1,2 @@
 
-- [Build](build.md)
+- [Build](Build)
